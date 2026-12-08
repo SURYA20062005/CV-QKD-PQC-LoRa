@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please confirm the complete research author list before citing this software."
+title: "CV-QKD with Post-Quantum Authentication over LoRa"
+type: software
+authors:
+  - family-names: "N"
+    given-names: "Surya"
